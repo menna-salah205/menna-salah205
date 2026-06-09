@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Menna Allah Salah
 
-<!--
-**menna-salah205/menna-salah205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Frontend Developer & UI/UX Design Enthusiast
 
-Here are some ideas to get you started:
+I bridge the gap between clean code and beautiful design. I specialize in turning complex designs (like Figma) into fully responsive, fast, and interactive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Skills
+
+* **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap, Responsive Web Design
+* **Design & Tools:** Figma, UI/UX Design Layouts, Digital Product Design
+* **Version Control:** Git, GitHub
+
+---
+
+### 🌟 What I Can Do For You:
+* Convert Figma/Adobe XD designs into pixel-perfect React or HTML/CSS code.
+* Build fully responsive web applications that look amazing on mobile, tablet, and desktop.
+* Create intuitive user interfaces with a clean, cute, and modern aesthetic.
+
+📩 **Let's connect on [LinkedIn](https://www.linkedin.com/in/menatalla-khalifa-a5a6bb407/)**
