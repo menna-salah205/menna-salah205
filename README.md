@@ -19,4 +19,4 @@ I bridge the gap between clean code and beautiful design. I specialize in turnin
 * Build fully responsive web applications that look amazing on mobile, tablet, and desktop.
 * Create intuitive user interfaces with a clean, cute, and modern aesthetic.
 
-📩 **Let's connect on [LinkedIn](www.linkedin.com/in/menna-allah-salah-a5a6bb407)**
+📩 **Let's connect on [LinkedIn](https://www.linkedin.com/in/menna-allah-salah-a5a6bb407)**
